@@ -23,7 +23,7 @@
 - [Repository Structure](#repository-structure)
 - [Installation and Usage](#installation-and-usage)
 - [Limitations and Future Work](#limitations-and-future-work)
-- [Author and Supervision](#author-and-supervision)
+
 
 ---
 
