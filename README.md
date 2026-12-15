@@ -64,13 +64,6 @@ flowchart LR
     G -.-> C
 ```
 
-### The OcrGNN Model
-
-![OcrGNN model architecture](assets/figures/ocr_gnn_architecture.png)
-
-1. **Node vectorization**: text embedding (dimension 256) and geometric features `(x, y, l, h)`.
-2. **Contextual encoding**: 2 GNN layers (hidden dimension 128) propagate information between neighbors.
-3. **Classification**: a BiLSTM followed by a linear layer predicts the class of each node.
 
 ## Methodology
 
