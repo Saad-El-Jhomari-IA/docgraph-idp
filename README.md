@@ -16,7 +16,7 @@
 
 - [Problem Statement](#problem-statement)
 - [Contributions](#contributions)
-- [Architecture](#architecture)
+
 - [Methodology](#methodology)
 - [Results](#results)
 - [Experiments](#experiments)
